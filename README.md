@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DimitrijeskiF&theme=dark&hide_border=true" />
+      <img src="https://streak-stats.demolab.com?user=DimitrijeskiF&hide_border=true" alt="GitHub Streak" />
+    </picture>
+  </a>
+</p>
+
 # Hi, I'm Filip 👋
 
 **Full-stack engineer, backend-focused, building AI features that work in production.**
