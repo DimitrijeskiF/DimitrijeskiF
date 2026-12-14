@@ -7,7 +7,7 @@
   </a>
 </p>
 
-# Hi, I'm Filip 👋
+# Hi, I'm Filip  👋
 
 **Full-stack engineer, backend-focused, building AI features that work in production.**
 
